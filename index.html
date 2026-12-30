@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mattayo Maikumo — Full-Stack Developer building practical web applications.">
+  <meta name="theme-color" content="#111318">
+  <title>Mattayo Maikumo | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Mattayo Maikumo home">MM<span>.</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://github.com/MattayoMaikumo" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> FULL-STACK DEVELOPMENT · KADUNA, NIGERIA</p>
+        <h1>Building useful<br><span>digital experiences.</span></h1>
+        <p class="hero-lede">I'm Mattayo Maikumo, a full-stack developer working across backend systems and frontend experiences. I enjoy turning practical problems into thoughtful, functional software.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <span>KADUNA, NIGERIA</span>
+          <span class="meta-line"></span>
+          <span>MECHATRONICS ENGINEERING · 2029</span>
+        </div>
+      </div>
+      <aside class="hero-panel reveal" aria-label="Developer profile">
+        <div class="panel-top"><span>PROFILE / 001</span><span>MM—26</span></div>
+        <div class="monogram">M<span>.</span></div>
+        <div class="panel-bottom">
+          <p class="panel-name">Mattayo Maikumo</p>
+          <p class="panel-role">FULL-STACK DEVELOPER</p>
+          <div class="panel-rule"></div>
+          <div class="panel-stack"><span>PYTHON</span><span>JAVASCRIPT</span><span>NODE.JS</span></div>
+        </div>
+        <span class="panel-orbit orbit-one"></span><span class="panel-orbit orbit-two"></span>
+      </aside>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>Engineering mindset.<br><span>Software solutions.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lede reveal">I build web applications with a focus on clear functionality, reliable backend logic and useful user experiences.</p>
+        <div class="about-detail reveal">
+          <p>My development work includes Python and Flask applications, REST APIs, database-backed features, authentication and automated testing. I also work with JavaScript and Node.js, while continuing to strengthen my frontend skills.</p>
+          <p>Alongside software development, I'm studying Mechatronics Engineering at the Air Force Institute of Technology in Kaduna. That background shapes how I approach problems: break them down, understand the system and build a practical solution.</p>
+          <div class="education-line"><span class="tiny-label">EDUCATION</span><strong>Air Force Institute of Technology</strong><span>Mechatronics Engineering · Expected 2029</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / TOOLKIT</p>
+          <h2>Tools I use to<br><span>make things work.</span></h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><span class="skill-index">01</span><h3>Languages</h3><p>Python<br>JavaScript</p></article>
+          <article class="skill-card reveal"><span class="skill-index">02</span><h3>Frontend</h3><p>HTML5 · CSS3<br>React fundamentals</p></article>
+          <article class="skill-card reveal"><span class="skill-index">03</span><h3>Backend</h3><p>Flask<br>Node.js · REST APIs</p></article>
+          <article class="skill-card reveal"><span class="skill-index">04</span><h3>Data & quality</h3><p>SQLite · SQL<br>Automated testing</p></article>
+          <article class="skill-card reveal"><span class="skill-index">05</span><h3>Engineering</h3><p>Authentication<br>Application security</p></article>
+          <article class="skill-card reveal"><span class="skill-index">06</span><h3>Workflow</h3><p>Git · GitHub<br>VS Code · Debugging</p></article>
+        </div>
+        <p class="skills-note">Skills are presented by practical area; specific project examples are included where available.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading project-heading reveal">
+        <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with<br><span>a purpose.</span></h2></div>
+        <p class="heading-aside">A selection of work where I apply software development to real problems.</p>
+      </div>
+      <article class="project-card reveal">
+        <div class="project-visual">
+          <div class="app-window">
+            <div class="app-bar"><i></i><i></i><i></i><span>CAMPUSOS / DASHBOARD</span></div>
+            <div class="app-content">
+              <div class="app-sidebar"><b>CampusOS</b><span>Overview</span><span>My courses</span><span>Tasks</span><span>Study plan</span></div>
+              <div class="app-main"><small>YOUR ACADEMIC WORKSPACE</small><h4>Good afternoon.</h4><div class="app-stat-row"><div><small>OPEN TASKS</small><b>12</b></div><div><small>THIS WEEK</small><b>08</b></div></div><div class="app-task"><span></span><i></i><b></b></div><div class="app-task short"><span></span><i></i><b></b></div><div class="app-task"><span></span><i></i><b></b></div></div>
+            </div>
+          </div>
+          <span class="visual-caption">ACADEMIC PRODUCTIVITY PLATFORM / 2026</span>
+        </div>
+        <div class="project-info">
+          <div class="project-number">PROJECT 001 <span>FEATURED</span></div>
+          <h3>CampusOS</h3>
+          <p class="project-summary">A personalized academic productivity platform designed to help university students organize coursework, prioritize tasks and plan study time.</p>
+          <ul class="project-points">
+            <li>Task prioritization using urgency, importance and time-efficiency.</li>
+            <li>Course and task management with personalized study planning.</li>
+            <li>Flask backend, SQLite persistence and JavaScript frontend.</li>
+            <li>Authentication, account isolation, security controls and automated tests.</li>
+          </ul>
+          <div class="tag-list"><span>PYTHON</span><span>FLASK</span><span>JAVASCRIPT</span><span>SQLITE</span></div>
+          <a class="text-link" href="https://github.com/MattayoMaikumo/MyCampOS" target="_blank" rel="noopener">View source code <span>↗</span></a>
+        </div>
+      </article>
+      <p class="project-footnote">More projects will be added as they are ready to present.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">04 / CONTACT</p>
+        <h2>Have a project<br>or opportunity<span>?</span></h2>
+        <p class="contact-copy">I'm interested in connecting about junior developer opportunities, collaborations and practical software projects.</p>
+        <a class="button button-primary" href="https://github.com/MattayoMaikumo" target="_blank" rel="noopener">Connect on GitHub <span>↗</span></a>
+        <div class="contact-links"><a href="https://github.com/MattayoMaikumo" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#home">MM<span>.</span></a><span>© <span id="year"></span> Mattayo Maikumo</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
